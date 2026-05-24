@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew & Bean | Artisan Coffee House</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root {
+      --brown: #6B4226;
+      --cream: #FFF8F0;
+      --gold: #C8963E;
+      --dark: #2C1810;
+    }
+
+    body { font-family: 'Segoe UI', system-ui, sans-serif; }
+
+    /* Navbar */
+    .navbar { background: rgba(44, 24, 16, 0.95) !important; backdrop-filter: blur(10px); }
+    .navbar-brand { font-family: Georgia, serif; font-size: 1.6rem; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1400&h=800&fit=crop') center/cover;
+      min-height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+    .hero h1 { font-size: 4rem; font-weight: 800; }
+    .hero .lead { font-size: 1.3rem; max-width: 550px; }
+
+    /* Menu Cards */
+    .menu-card {
+      border: none;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .menu-card:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(0,0,0,0.12); }
+    .menu-card img { height: 220px; object-fit: cover; }
+
+    .price-tag {
+      background: var(--brown);
+      color: white;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* Testimonials */
+    .testimonial-card {
+      background: var(--cream);
+      border: none;
+      border-radius: 16px;
+      padding: 30px;
+    }
+    .stars { color: var(--gold); }
+
+    /* CTA */
+    .cta-section {
+      background: linear-gradient(135deg, #6B4226, #2C1810);
+    }
+
+    /* Smooth scroll */
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#"><i class="bi bi-cup-hot-fill"></i> Brew &amp; Bean</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#location">Location</a></li>
+      </ul>
+      <a href="#location" class="btn btn-outline-warning ms-lg-3">Order Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-7">
+        <p class="text-warning fw-semibold mb-2">—— EST. 2015 ——</p>
+        <h1 class="mb-3">Start Your Day<br>With Perfect Coffee</h1>
+        <p class="lead mb-4">Hand-selected beans, roasted in-house daily. Every cup brewed with care by our expert baristas.</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#menu" class="btn btn-warning btn-lg fw-bold px-4">Explore Menu</a>
+          <a href="#location" class="btn btn-outline-light btn-lg">Find Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="py-5" id="menu">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <span class="badge rounded-pill text-bg-warning mb-2">Our Menu</span>
+      <h2 class="fw-bold">Handcrafted With Love</h2>
+      <p class="text-muted">From classic espresso to signature creations</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Item 1 -->
+      <div class="col-md-4">
+        <div class="card menu-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop" alt="Espresso">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="fw-bold">Classic Espresso</h5>
+              <span class="price-tag">$3.50</span>
+            </div>
+            <p class="text-muted small">Double shot of our signature dark roast. Rich, bold, and smooth.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-4">
+        <div class="card menu-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Cappuccino">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="fw-bold">Velvet Cappuccino</h5>
+              <span class="price-tag">$4.50</span>
+            </div>
+            <p class="text-muted small">Espresso with steamed milk and a thick layer of micro-foam.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-4">
+        <div class="card menu-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop" alt="Latte">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="fw-bold">Caramel Latte</h5>
+              <span class="price-tag">$5.00</span>
+            </div>
+            <p class="text-muted small">House-made caramel syrup, espresso, and creamy steamed milk.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="col-md-4">
+        <div class="card menu-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&h=300&fit=crop" alt="Cold Brew">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="fw-bold">Cold Brew</h5>
+              <span class="price-tag">$4.00</span>
+            </div>
+            <p class="text-muted small">18-hour steeped, served over ice. Smooth, naturally sweet, never bitter.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="col-md-4">
+        <div class="card menu-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" alt="Mocha">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="fw-bold">Mocha Dream</h5>
+              <span class="price-tag">$5.50</span>
+            </div>
+            <p class="text-muted small">Belgian chocolate, espresso, steamed milk, topped with whipped cream.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="col-md-4">
+        <div class="card menu-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1532634922-8fe0b757fb13?w=400&h=300&fit=crop" alt="Matcha">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="fw-bold">Matcha Latte</h5>
+              <span class="price-tag">$5.00</span>
+            </div>
+            <p class="text-muted small">Premium Japanese matcha whisked with steamed oat milk. Vegan-friendly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="py-5 bg-light" id="about">
+  <div class="container py-4">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=450&fit=crop" 
+             alt="Coffee roasting" class="img-fluid rounded-4 shadow">
+      </div>
+      <div class="col-lg-6">
+        <span class="badge rounded-pill text-bg-warning mb-2">Our Story</span>
+        <h2 class="fw-bold mb-3">Beans Roasted Daily,<br>Served With Passion</h2>
+        <p class="text-muted mb-3">
+          We source single-origin beans from ethical farms in Ethiopia, Colombia, and Guatemala. 
+          Every batch is roasted in-house each morning by our master roaster, Marco.
+        </p>
+        <p class="text-muted mb-4">
+          What started as a tiny cart at the farmers market is now a community hub — 
+          a place where neighbors meet, ideas are born, and every cup tells a story.
+        </p>
+        <div class="row g-3 text-center">
+          <div class="col-4"><h3 class="fw-bold" style="color:var(--brown)">10+</h3><small class="text-muted">Years</small></div>
+          <div class="col-4"><h3 class="fw-bold" style="color:var(--brown)">500+</h3><small class="text-muted">5★ Reviews</small></div>
+          <div class="col-4"><h3 class="fw-bold" style="color:var(--brown)">8</h3><small class="text-muted">Baristas</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="py-5" id="reviews">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <span class="badge rounded-pill text-bg-warning mb-2">Testimonials</span>
+      <h2 class="fw-bold">What Our Customers Say</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial-card shadow-sm">
+          <div class="stars mb-2">★★★★★</div>
+          <p class="mb-3 fst-italic">"Best cappuccino in the city. The foam is always perfect and the atmosphere makes me want to stay all day."</p>
+          <div class="d-flex align-items-center">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop" class="rounded-circle me-2" width="45" height="45" alt="">
+            <div><strong>Emily R.</strong><br><small class="text-muted">Regular Customer</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card shadow-sm">
+          <div class="stars mb-2">★★★★★</div>
+          <p class="mb-3 fst-italic">"I'm picky about my cold brew. Brew & Bean nails it every time — smooth, no bitterness. My morning ritual."</p>
+          <div class="d-flex align-items-center">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop" class="rounded-circle me-2" width="45" height="45" alt="">
+            <div><strong>James K.</strong><br><small class="text-muted">Remote Worker</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card shadow-sm">
+          <div class="stars mb-2">★★★★★</div>
+          <p class="mb-3 fst-italic">"The Matcha Latte changed my life. Vegan options that actually taste amazing. My weekend go-to spot."</p>
+          <div class="d-flex align-items-center">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop" class="rounded-circle me-2" width="45" height="45" alt="">
+            <div><strong>Sarah L.</strong><br><small class="text-muted">Food Blogger</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCATION ===== -->
+<section class="py-5 bg-light" id="location">
+  <div class="container py-4">
+    <div class="row">
+      <div class="col-lg-5 mb-4 mb-lg-0">
+        <span class="badge rounded-pill text-bg-warning mb-2">Visit Us</span>
+        <h2 class="fw-bold mb-3">Come Say Hello</h2>
+        <p class="text-muted mb-4">We're tucked in the heart of downtown, ready to serve you the perfect cup.</p>
+
+        <div class="d-flex align-items-start mb-3">
+          <i class="bi bi-geo-alt-fill fs-4 me-3" style="color:var(--brown)"></i>
+          <div><strong>Address</strong><br><span class="text-muted">456 Oak Avenue, Downtown District</span></div>
+        </div>
+        <div class="d-flex align-items-start mb-3">
+          <i class="bi bi-clock-fill fs-4 me-3" style="color:var(--brown)"></i>
+          <div>
+            <strong>Hours</strong><br>
+            <span class="text-muted">Mon-Fri: 6:30 AM – 8:00 PM</span><br>
+            <span class="text-muted">Sat-Sun: 7:30 AM – 9:00 PM</span>
+          </div>
+        </div>
+        <div class="d-flex align-items-start mb-4">
+          <i class="bi bi-telephone-fill fs-4 me-3" style="color:var(--brown)"></i>
+          <div><strong>Phone</strong><br><span class="text-muted">(555) 987-6543</span></div>
+        </div>
+
+        <a href="#" class="btn btn-lg fw-bold text-white px-4" style="background:var(--brown)">Get Directions</a>
+      </div>
+      <div class="col-lg-7">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=700&h=500&fit=crop" 
+             alt="Coffee shop interior" class="img-fluid rounded-4 shadow">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section py-5 text-center text-white">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Join Our Loyalty Program</h2>
+    <p class="lead mb-4">Buy 10 coffees, get the 11th free. Plus exclusive member-only perks every month.</p>
+    <a href="#" class="btn btn-warning btn-lg fw-bold px-5">Sign Up Free</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="text-white py-4" style="background:var(--dark)">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5><i class="bi bi-cup-hot-fill me-1"></i>Brew &amp; Bean</h5>
+        <small class="text-white-50">Artisan coffee since 2015.</small>
+      </div>
+      <div class="col-md-4 mb-3 mb-md-0">
+        <a href="#menu" class="text-white-50 text-decoration-none d-block">Menu</a>
+        <a href="#about" class="text-white-50 text-decoration-none d-block">Our Story</a>
+        <a href="#location" class="text-white-50 text-decoration-none d-block">Location</a>
+      </div>
+      <div class="col-md-4">
+        <a href="#" class="text-white-50 me-3"><i class="bi bi-instagram fs-5"></i></a>
+        <a href="#" class="text-white-50 me-3"><i class="bi bi-facebook fs-5"></i></a>
+        <a href="#" class="text-white-50 me-3"><i class="bi bi-tiktok fs-5"></i></a>
+      </div>
+    </div>
+    <hr class="border-secondary my-3">
+    <small class="text-white-50">&copy; 2025 Brew & Bean Coffee House. All rights reserved.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
